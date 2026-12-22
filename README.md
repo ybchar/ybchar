@@ -1,4 +1,5 @@
 <!-- pokeailday-pet:start -->
+<!-- pokeailday-pet:mac 18516f4c-67a7-420a-90d7-f8e7dd88a346 -->
 [![PokeAIlday에서 키우는 내 대표 펫](./pokeailday-pet.gif)](https://pokeailday.com/#github-pet)
 <!-- pokeailday-pet:end -->
 
